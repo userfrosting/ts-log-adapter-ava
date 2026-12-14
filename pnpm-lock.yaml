@@ -17,7 +17,7 @@ importers:
         version: 7.30.21(@types/node@26.6.12)
       '@microsoft/api-extractor':
         specifier: ^7.34.3
-        version: 7.60.2(@types/node@26.6.12)
+        version: 7.61.0(@types/node@26.6.12)
       '@types/node':
         specifier: ^26.1.0
         version: 26.6.12
@@ -323,8 +323,12 @@ packages:
     resolution: {integrity: sha512-wgwh//FGNsKXgJ6SS3587gfJrAOjfqD5nfWCZLtsB7CTTn8E+dynemhPgVoGwqgpGVPRQaXGWeuwBo8WTtcVJw==}
     engines: {node: '>=20.9.0'}
 
-  '@microsoft/api-extractor@7.60.2':
-    resolution: {integrity: sha512-owna1VUKWRkaLOuc31tI5f0/KGIGUCRT4Rm1ajboKwDTutyFS+mrl/TCeeQpp6rvw/5gXJBQDHg1Nk5ldC4jsw==}
+  '@microsoft/api-extractor-model@7.33.18':
+    resolution: {integrity: sha512-RknFY/CDTV3/bLZCPmX91f/iK4BuB3rZICDxQG6gUM9e6d0Cf8/JQ9GAstiI+y3qhZnugEdXmsJNrZB76HPOcQ==}
+    engines: {node: '>=20.9.0'}
+
+  '@microsoft/api-extractor@7.61.0':
+    resolution: {integrity: sha512-WkVdDjKc1jkTBfky89qs5aLQRSbb7qfODNY90p2ltxBGPwLLkpvhc0gAaPd4ACI+Al99DUL9rNDUIVIckkS78w==}
     engines: {node: '>=20.9.0'}
     hasBin: true
 
@@ -364,6 +368,15 @@ packages:
       '@types/node':
         optional: true
 
+  '@rushstack/node-core-library@5.25.4':
+    resolution: {integrity: sha512-j0jLPqWoxowzTmtRZZ5oCaAnVALe48UmV2HsEvTdiEews4Ilh5FcM6QId1X3HRMzlZslaNMTy1PCLf2HHBSk9w==}
+    engines: {node: '>=20.9.0'}
+    peerDependencies:
+      '@types/node': '*'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+
   '@rushstack/problem-matcher@0.2.1':
     resolution: {integrity: sha512-gulfhBs6n+I5b7DvjKRfhMGyUejtSgOHTclF/eONr8hcgF1APEDjhxIsfdUYYMzC3rvLwGluqLjbwCFZ8nxrog==}
     peerDependencies:
@@ -376,6 +389,15 @@ packages:
     resolution: {integrity: sha512-SHZdzc9b2ptUb5uvRWALtAceD/QKZ4UAnZjcaKviTMPmHBnW14gs7XDocn6sDv2EqgnxxFPFkpV7/I3cUijCbw==}
     engines: {node: '>=20.9.0'}
 
+  '@rushstack/terminal@0.24.10':
+    resolution: {integrity: sha512-OXHYAgEK8FM3UTR2bwLlE+0Ki/JRXfblMrMwHxfTDQXsXhaVaebQO94EQZtfgqpIcT4nLfL7IW/YwGfMVVM4KQ==}
+    engines: {node: '>=20.9.0'}
+    peerDependencies:
+      '@types/node': '*'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+
   '@rushstack/terminal@0.24.9':
     resolution: {integrity: sha512-CqzfVWhyDoP42gNy70i+YN6uZPyFeRXjE88C2hbpyFZrZrHfpbjF6y4La3e/VoW3hdEIPEn5LAv+3UB1SztcVw==}
     engines: {node: '>=20.9.0'}
@@ -387,6 +409,10 @@ packages:
 
   '@rushstack/ts-command-line@5.3.19':
     resolution: {integrity: sha512-qPniAxmwWkdxC814p3hDA8yn10z0Oi2IDKC66VzYP/4a+YWu4cSs/+1MUdzb+fgvpoK9LLdugqSahxSQpwVY2w==}
+    engines: {node: '>=20.9.0'}
+
+  '@rushstack/ts-command-line@5.3.20':
+    resolution: {integrity: sha512-hUnKANoseowG3nbyzi8nZx7L46T8bMZj0BLbbzEHUDwDrIsUHDXN2r7SwMODvh/52oHE0R0zr49MGfmpyxdgSg==}
     engines: {node: '>=20.9.0'}
 
   '@sindresorhus/merge-streams@4.0.0':
@@ -648,12 +674,8 @@ packages:
   blueimp-md5@2.19.0:
     resolution: {integrity: sha512-DRQrD6gJyy8FbiE4s+bDoXS9hiW3Vbx5uCdwvcCf3zLHL+Iv7LtGHLpr+GZV8rHG8tK766FGYBwRbu8pELTt+w==}
 
-  brace-expansion@5.1.0:
-    resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
-    engines: {node: 20 || >=22}
-
-  brace-expansion@5.1.2:
-    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
+  brace-expansion@5.1.4:
+    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -1189,16 +1211,12 @@ packages:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
 
-  minimatch@10.2.3:
-    resolution: {integrity: sha512-Rwi3pnapEqirPSbWbrZaa6N3nmqq4Xer/2XooiOKyV3q12ML06f7MOuc5DVH8ONZIFhwIYQ3yzPH4nt7iWHaTg==}
-    engines: {node: 18 || 20 || >=22}
-
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
   minimist-options@4.1.0:
@@ -1862,17 +1880,25 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@microsoft/api-extractor@7.60.2(@types/node@26.6.12)':
+  '@microsoft/api-extractor-model@7.33.18(@types/node@26.6.12)':
     dependencies:
-      '@microsoft/api-extractor-model': 7.33.17(@types/node@26.6.12)
       '@microsoft/tsdoc': 0.17.1
       '@microsoft/tsdoc-config': 0.18.3
-      '@rushstack/node-core-library': 5.25.3(@types/node@26.6.12)
+      '@rushstack/node-core-library': 5.25.4(@types/node@26.6.12)
+    transitivePeerDependencies:
+      - '@types/node'
+
+  '@microsoft/api-extractor@7.61.0(@types/node@26.6.12)':
+    dependencies:
+      '@microsoft/api-extractor-model': 7.33.18(@types/node@26.6.12)
+      '@microsoft/tsdoc': 0.17.1
+      '@microsoft/tsdoc-config': 0.18.3
+      '@rushstack/node-core-library': 5.25.4(@types/node@26.6.12)
       '@rushstack/rig-package': 0.7.4
-      '@rushstack/terminal': 0.24.9(@types/node@26.6.12)
-      '@rushstack/ts-command-line': 5.3.19(@types/node@26.6.12)
+      '@rushstack/terminal': 0.24.10(@types/node@26.6.12)
+      '@rushstack/ts-command-line': 5.3.20(@types/node@26.6.12)
       diff: 8.0.4
-      minimatch: 10.2.3
+      minimatch: 11.0.12
       resolve: 1.22.14
       semver: 7.7.4
       source-map: 0.6.1
@@ -1920,6 +1946,19 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
 
+  '@rushstack/node-core-library@5.25.4(@types/node@26.6.12)':
+    dependencies:
+      ajv: 8.20.0
+      ajv-draft-04: 1.0.0(ajv@8.20.0)
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      fs-extra: 11.3.6
+      import-lazy: 4.0.0
+      jju: 1.4.0
+      resolve: 1.22.14
+      semver: 7.7.4
+    optionalDependencies:
+      '@types/node': 26.6.12
+
   '@rushstack/problem-matcher@0.2.1(@types/node@26.6.12)':
     optionalDependencies:
       '@types/node': 26.6.12
@@ -1928,6 +1967,14 @@ snapshots:
     dependencies:
       jju: 1.4.0
       resolve: 1.22.14
+
+  '@rushstack/terminal@0.24.10(@types/node@26.6.12)':
+    dependencies:
+      '@rushstack/node-core-library': 5.25.4(@types/node@26.6.12)
+      '@rushstack/problem-matcher': 0.2.1(@types/node@26.6.12)
+      supports-color: 8.1.1
+    optionalDependencies:
+      '@types/node': 26.6.12
 
   '@rushstack/terminal@0.24.9(@types/node@26.6.12)':
     dependencies:
@@ -1940,6 +1987,15 @@ snapshots:
   '@rushstack/ts-command-line@5.3.19(@types/node@26.6.12)':
     dependencies:
       '@rushstack/terminal': 0.24.9(@types/node@26.6.12)
+      '@types/argparse': 1.0.38
+      argparse: 1.0.10
+      string-argv: 0.3.2
+    transitivePeerDependencies:
+      - '@types/node'
+
+  '@rushstack/ts-command-line@5.3.20(@types/node@26.6.12)':
+    dependencies:
+      '@rushstack/terminal': 0.24.10(@types/node@26.6.12)
       '@types/argparse': 1.0.38
       argparse: 1.0.10
       string-argv: 0.3.2
@@ -2160,11 +2216,7 @@ snapshots:
 
   blueimp-md5@2.19.0: {}
 
-  brace-expansion@5.1.0:
-    dependencies:
-      balanced-match: 4.0.4
-
-  brace-expansion@5.1.2:
+  brace-expansion@5.1.4:
     dependencies:
       balanced-match: 4.0.4
 
@@ -2480,7 +2532,7 @@ snapshots:
 
   glob@14.0.7:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.12
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -2672,18 +2724,14 @@ snapshots:
 
   mimic-function@5.0.1: {}
 
-  minimatch@10.2.3:
-    dependencies:
-      brace-expansion: 5.1.0
-
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.1.0
+      brace-expansion: 5.1.4
 
-  minimatch@11.0.10:
+  minimatch@11.0.12:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.2
+      brace-expansion: 5.1.4
 
   minimist-options@4.1.0:
     dependencies:
